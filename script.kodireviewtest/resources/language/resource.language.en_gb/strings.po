@@ -1,0 +1,17 @@
+# Kodi Media Center language file
+# Addon Name: Review Bot Script Test
+# Addon id: script.kodireviewtest
+# Addon Provider: MikeSiLVO
+msgid ""
+msgstr ""
+"Project-Id-Version: script.kodireviewtest\n"
+"Report-Msgid-Bugs-To: https://github.com/MikeSiLVO/kodi-review\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#32000"
+msgid "Hello from the script test"
+msgstr ""
