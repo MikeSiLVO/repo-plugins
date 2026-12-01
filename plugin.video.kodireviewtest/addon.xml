@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.kodireviewtest" name="Review Bot Test" version="1.0.0" provider-name="MikeSiLVO">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Test add-on for the kodi-review bot</summary>
+    <description lang="en_GB">A one-folder listing used to test the add-on check on a fork. Not for the Kodi repo.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-only</license>
+    <source>https://github.com/MikeSiLVO/kodi-review</source>
+    <news>v1.0.0
+- First test version</news>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>

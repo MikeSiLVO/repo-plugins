@@ -1,0 +1,17 @@
+# Kodi Media Center language file
+# Addon Name: Review Bot Test
+# Addon id: plugin.video.kodireviewtest
+# Addon Provider: MikeSiLVO
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.kodireviewtest\n"
+"Report-Msgid-Bugs-To: https://github.com/MikeSiLVO/kodi-review\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#30000"
+msgid "Videos"
+msgstr ""
